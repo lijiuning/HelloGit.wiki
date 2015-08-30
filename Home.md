@@ -1,4 +1,4 @@
 Welcome to the HelloGit wiki!
 # Wiki #
 
-## This file will descripte what we do here ##
+## This file descript what we do here ##
